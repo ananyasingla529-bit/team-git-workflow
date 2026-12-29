@@ -3,8 +3,19 @@ const form = document.getElementById("task-form");
 const input = document.getElementById("task-input");
 const list = document.getElementById("task-list");
 
-// Stop the page from reloading when the form is submitted
+// Run this when the Add button is clicked or Enter is pressed
 form.addEventListener("submit", function (event) {
   event.preventDefault();
-  // Adding tasks will be built in a feature branch
+
+  const text = input.value.trim();
+  if (text === "") {
+    return;
+  }
+
+  const item = document.createElement("li");
+  item.textContent = text;
+  list.appendChild(item);
+
+  input.value = "";
+  input.focus();
 });
