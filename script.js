@@ -27,6 +27,17 @@ form.addEventListener("submit", function (event) {
 
   item.appendChild(checkbox);
   item.appendChild(label);
+  
+  const deleteButton = document.createElement("button");
+  deleteButton.type = "button";
+  deleteButton.textContent = "Delete";
+
+  // Remove this task when the button is clicked
+  deleteButton.addEventListener("click", function () {
+    item.remove();
+  });
+
+  item.appendChild(deleteButton);
   list.appendChild(item);
 
   input.value = "";
