@@ -8,6 +8,8 @@ This is a solo project. Pull requests were self-reviewed, because GitHub does no
 - Add a task with the Add button or the Enter key
 - Empty tasks are ignored
 - The input box clears after each task
+- Mark a task as done with a checkbox
+- Delete a task
 
 Tasks are not saved, so they disappear when the page is refreshed.
 

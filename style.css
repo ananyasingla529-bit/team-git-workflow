@@ -40,3 +40,8 @@ li input {
   text-decoration: line-through;
   color: #888;
 }
+
+li button {
+  margin-left: 12px;
+  padding: 2px 8px;
+}
